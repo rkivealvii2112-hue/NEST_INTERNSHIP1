@@ -1,0 +1,19 @@
+in the address bar of the required folder type <code .> to open the folder in vs code
+to get the structure -> ! enter -> we will get the entire structure of the html code
+
+calling class in style sheet -> .classname
+calling attributes in style sheet -> #attributename
+display flex
+justify content
+align centre
+
+
+{:-> task : to create a portfolio}
+minimum : about me,projects and skills->certification 
+navbar : must in eachpage
+photo is a must
+index.html
+skills.html
+project.html
+contact.html -> add a map (using iframe) also add a form to raise an inquiry
+first item in body should be navbar

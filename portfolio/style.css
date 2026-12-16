@@ -1,0 +1,782 @@
+/* =========================================================
+   Warm Minimal Brown Aesthetic — Alvina Aju Portfolio
+   ========================================================= */
+
+:root { /* Stores reusable color, shadow, and corner-rounding variables for the whole site */
+  --bg-primary: #FAF6F1;      /* Soft warm cream color for the main page background */
+  --bg-tinted: #F2EAE1;       /* Slightly darker oat/sand color for alternating sections */
+  --surface: #FFFDFB;         /* Warm off-white color for cards and boxes */
+  --text-primary: #2C1E16;    /* Very dark coffee brown for headings and main text */
+  --text-secondary: #6B5344;  /* Medium mocha brown for paragraphs and subtitles */
+  --text-muted: #8C7365;      /* Soft taupe brown for small labels */
+  --accent: #7C4A2D;          /* Rich chestnut brown for buttons and active links */
+  --accent-hover: #5E361F;    /* Darker roast brown when hovering over primary buttons */
+  --accent-soft: #EFE3D6;     /* Light latte color for badges and soft highlights */
+  --caramel: #B87D56;         /* Warm caramel color for small accents and timeline lines */
+  --border: #E3D7CA;          /* Soft beige color for thin borders */
+  --shadow-sm: 0 2px 10px rgba(44, 30, 22, 0.04); /* Very gentle shadow under cards */
+  --shadow-md: 0 10px 28px rgba(44, 30, 22, 0.08); /* Stronger shadow for hovered cards and photo frame */
+  --radius-sm: 8px;           /* Slightly rounded corners (buttons, inputs) */
+  --radius-md: 14px;          /* Medium rounded corners (cards, photo) */
+  --radius-lg: 20px;          /* Extra-rounded corners (outer photo frame) */
+} /* Ends the :root variable definitions */
+
+*, /* Selects every element on the page */
+*::before, /* Selects decorative ::before elements */
+*::after { /* Selects decorative ::after elements and starts the reset block */
+  box-sizing: border-box; /* Makes padding and borders count inside width/height so boxes don't grow unexpectedly */
+  margin: 0; /* Removes default outer spacing from every element */
+  padding: 0; /* Removes default inner spacing from every element */
+} /* Ends the global reset */
+
+html { /* Styles the root HTML element */
+  scroll-behavior: smooth; /* Makes jumping to sections scroll smoothly instead of snapping */
+} /* Ends the html rule */
+
+body { /* Sets the base look and layout of the page body */
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; /* Uses Inter font with clean system fallbacks */
+  background-color: var(--bg-primary); /* Applies the warm cream background */
+  color: var(--text-primary); /* Sets default text to dark coffee brown */
+  line-height: 1.65; /* Adds comfortable breathing room between lines of text */
+  display: flex; /* Turns body into a flex container so the footer stays at the bottom */
+  flex-direction: column; /* Stacks navbar, main content, and footer top-to-bottom */
+  min-height: 100vh; /* Makes the page at least as tall as the full screen */
+  -webkit-font-smoothing: antialiased; /* Makes text edges look smoother on Mac/Safari/Chrome */
+} /* Ends the body rule */
+
+main { /* Styles the main content wrapper */
+  flex: 1; /* Stretches main to fill empty space so the footer stays pushed to the bottom */
+} /* Ends the main rule */
+
+h1, h2, h3, h4, .nav-brand, .banner-title { /* Groups all headings, logo text, and banner titles */
+  font-family: 'Fraunces', Georgia, serif; /* Uses the decorative Fraunces serif font */
+  color: var(--text-primary); /* Sets heading text to dark coffee brown */
+  line-height: 1.22; /* Keeps multi-line headings tight and neat */
+} /* Ends the heading group rule */
+
+a { /* Default style for all clickable links */
+  color: inherit; /* Uses the surrounding text color instead of browser blue */
+  text-decoration: none; /* Removes the default underline under links */
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease; /* Smoothly fades color/border changes on hover */
+} /* Ends the link rule */
+
+.container { /* Reusable wrapper that centers content on wide screens */
+  width: 100%; /* Takes full width on smaller screens */
+  max-width: 1100px; /* Stops content from getting wider than 1100px */
+  margin: 0 auto; /* Centers the container horizontally */
+  padding: 0 1.5rem; /* Adds left and right breathing room on small screens */
+} /* Ends the .container rule */
+
+/* =========================================================
+   Navigation Bar (First element inside <body>)
+   ========================================================= */
+.navbar { /* Styles the top navigation bar */
+  position: sticky; /* Keeps the navbar stuck to the top when scrolling */
+  top: 0; /* Pins it right at the very top (0px) */
+  z-index: 1000; /* Keeps the navbar above all other content */
+  background-color: rgba(250, 246, 241, 0.92); /* Slightly see-through cream background */
+  backdrop-filter: blur(10px); /* Softly blurs page content scrolling behind the navbar */
+  border-bottom: 1px solid var(--border); /* Adds a thin bottom divider line */
+} /* Ends the .navbar rule */
+
+.nav-container { /* Inner layout wrapper for the navbar */
+  max-width: 1100px; /* Matches the page content width */
+  margin: 0 auto; /* Centers the navbar contents */
+  padding: 1rem 1.5rem; /* Adds top/bottom and side spacing */
+  display: flex; /* Lines up the brand name and menu links side by side */
+  align-items: center; /* Vertically centers everything inside the navbar */
+  justify-content: space-between; /* Pushes brand name to the left and links to the right */
+} /* Ends the .nav-container rule */
+
+.nav-brand { /* Styles the "Alvina Aju." logo text */
+  font-size: 1.45rem; /* Makes the logo larger than normal text */
+  font-weight: 700; /* Makes the logo bold */
+  letter-spacing: -0.02em; /* Pulls letters slightly closer together */
+  color: var(--text-primary); /* Dark coffee brown color */
+} /* Ends the .nav-brand rule */
+
+.brand-dot { /* Styles the dot after your name in the logo */
+  color: var(--caramel); /* Colors just the dot warm caramel */
+} /* Ends the .brand-dot rule */
+
+.nav-links { /* Styles the list of top menu links */
+  list-style: none; /* Hides the default bullet points */
+  display: flex; /* Places menu links in a horizontal row */
+  align-items: center; /* Vertically centers the links */
+  gap: 2rem; /* Adds space between each menu link */
+} /* Ends the .nav-links rule */
+
+.nav-links a { /* Styles each individual menu link */
+  font-size: 0.95rem; /* Slightly compact menu text size */
+  font-weight: 500; /* Medium text thickness */
+  color: var(--text-secondary); /* Medium mocha brown color */
+  padding-bottom: 0.25rem; /* Leaves room for the underline below the text */
+  border-bottom: 2px solid transparent; /* Invisible bottom border so hovering/active doesn't shift text */
+} /* Ends the .nav-links a rule */
+
+.nav-links a:hover { /* When hovering the mouse over a menu link */
+  color: var(--accent); /* Turns the link chestnut brown */
+} /* Ends the hover rule */
+
+.nav-links a.active { /* Styles the link for the page you are currently viewing */
+  color: var(--accent); /* Highlights text in chestnut brown */
+  font-weight: 600; /* Makes the active link semi-bold */
+  border-bottom-color: var(--accent); /* Shows the chestnut underline beneath the active page */
+} /* Ends the active link rule */
+
+.nav-toggle { /* Styles the mobile hamburger menu button */
+  display: none; /* Hides the button on desktop screens */
+  flex-direction: column; /* Stacks the 3 icon bars vertically when shown on mobile */
+  gap: 5px; /* Space between the 3 bars */
+  background: none; /* Removes default button gray background */
+  border: none; /* Removes default button border */
+  cursor: pointer; /* Shows a hand pointer on hover */
+  padding: 0.25rem; /* Adds a little extra click padding */
+} /* Ends the .nav-toggle rule */
+
+.nav-toggle span { /* Styles each of the 3 horizontal lines in the hamburger icon */
+  display: block; /* Makes each span act like a visible box */
+  width: 24px; /* Line width */
+  height: 2px; /* Line thickness */
+  background-color: var(--text-primary); /* Dark coffee brown line color */
+  border-radius: 2px; /* Slightly rounds the line ends */
+} /* Ends the .nav-toggle span rule */
+
+/* =========================================================
+   Buttons & Badges
+   ========================================================= */
+.badge, .section-eyebrow { /* Shared look for small pill labels above titles */
+  display: inline-block; /* Lets us add padding while staying inline */
+  font-size: 0.8rem; /* Small label text */
+  font-weight: 600; /* Semi-bold text */
+  letter-spacing: 0.04em; /* Slightly wider letter spacing */
+  text-transform: uppercase; /* Turns all letters into CAPITAL LETTERS */
+  color: var(--accent); /* Chestnut brown text */
+  background-color: var(--accent-soft); /* Soft latte pill background */
+  padding: 0.35rem 0.8rem; /* Inner pill padding */
+  border-radius: 999px; /* Fully rounds the ends into a pill shape */
+  margin-bottom: 1rem; /* Space below the pill */
+} /* Ends the badge/eyebrow rule */
+
+.btn { /* Base layout and look shared by all buttons */
+  display: inline-flex; /* Centers text and icons inside the button */
+  align-items: center; /* Vertically centers button text */
+  justify-content: center; /* Horizontally centers button text */
+  gap: 0.4rem; /* Space between text and icons if used */
+  font-family: 'Inter', sans-serif; /* Uses Inter font on button elements */
+  font-size: 0.92rem; /* Button text size */
+  font-weight: 500; /* Medium text thickness */
+  padding: 0.72rem 1.35rem; /* Button inner height and width padding */
+  border-radius: var(--radius-sm); /* Rounded corners */
+  border: 1px solid transparent; /* Reserves 1px border space so all button styles match height */
+  cursor: pointer; /* Shows hand cursor on hover */
+  transition: all 0.2s ease; /* Smoothly animates colors and hover movement */
+} /* Ends the .btn rule */
+
+.btn-sm { /* Smaller button size used inside project cards */
+  padding: 0.5rem 1rem; /* Tighter padding */
+  font-size: 0.86rem; /* Slightly smaller text */
+} /* Ends the .btn-sm rule */
+
+.btn-full { /* Makes a button stretch across the full width of its container */
+  width: 100%; /* 100% width */
+} /* Ends the .btn-full rule */
+
+.btn-primary { /* Solid dark brown main action button */
+  background-color: var(--accent); /* Chestnut brown fill */
+  color: #FFFDFB; /* Warm white text */
+} /* Ends the .btn-primary rule */
+
+.btn-primary:hover { /* Hover effect for the primary button */
+  background-color: var(--accent-hover); /* Darkens background slightly */
+  transform: translateY(-1px); /* Gently lifts the button up by 1px */
+} /* Ends the primary hover rule */
+
+.btn-secondary { /* White/ivory button with a thin border */
+  background-color: var(--surface); /* Warm off-white fill */
+  color: var(--text-primary); /* Dark coffee brown text */
+  border-color: var(--border); /* Soft beige border */
+} /* Ends the .btn-secondary rule */
+
+.btn-secondary:hover { /* Hover effect for the secondary button */
+  border-color: var(--accent); /* Turns border chestnut brown */
+  color: var(--accent); /* Turns text chestnut brown */
+} /* Ends the secondary hover rule */
+
+.btn-ghost { /* Clean text-only button with no background or border */
+  color: var(--accent); /* Chestnut brown text */
+  padding-left: 0.6rem; /* Narrower left padding */
+  padding-right: 0.6rem; /* Narrower right padding */
+} /* Ends the .btn-ghost rule */
+
+.btn-ghost:hover { /* Hover effect for the ghost button */
+  background-color: var(--accent-soft); /* Adds a soft latte background tint */
+} /* Ends the ghost hover rule */
+
+/* =========================================================
+   Hero Section (index.html)
+   ========================================================= */
+.hero-section { /* Top intro area on the Home page */
+  padding: 4.5rem 0 4rem; /* Generous top and bottom space */
+} /* Ends the .hero-section rule */
+
+.hero-grid { /* Two-column layout for photo and intro text */
+  display: grid; /* Uses CSS Grid */
+  grid-template-columns: 0.85fr 1.25fr; /* Makes the text column wider than the photo column */
+  gap: 3.5rem; /* Space between the photo and text columns */
+  align-items: center; /* Vertically centers photo and text with each other */
+} /* Ends the .hero-grid rule */
+
+.photo-frame { /* Outer tinted frame around your profile picture */
+  background-color: var(--bg-tinted); /* Oat background behind the photo border */
+  padding: 0.75rem; /* Thickness of the decorative frame */
+  border-radius: var(--radius-lg); /* Large rounded outer corners */
+  border: 1px solid var(--border); /* Thin beige border */
+  box-shadow: var(--shadow-md); /* Soft drop shadow */
+  max-width: 340px; /* Keeps the photo from growing too large */
+  margin: 0 auto; /* Centers the photo frame inside its column */
+} /* Ends the .photo-frame rule */
+
+.profile-photo { /* Styles the profile picture itself */
+  display: block; /* Removes tiny unwanted gap under images */
+  width: 100%; /* Fills the inner width of the frame */
+  aspect-ratio: 1 / 1; /* Forces the image into a perfect square */
+  object-fit: cover; /* Crops the photo cleanly without squishing it */
+  border-radius: var(--radius-md); /* Rounded corners matching the outer frame */
+} /* Ends the .profile-photo rule */
+
+.hero-content h1 { /* Styles the "Hi, I'm Alvina Aju." heading */
+  font-size: clamp(2.2rem, 4vw, 3.1rem); /* Smoothly scales font size between phone and desktop screens */
+  margin-bottom: 1rem; /* Space below the heading */
+  letter-spacing: -0.02em; /* Pulls letters slightly closer for a clean display look */
+} /* Ends the hero h1 rule */
+
+.lead-subtitle { /* Styles the stronger intro sentence right under the greeting */
+  font-size: 1.12rem; /* Slightly larger than regular paragraphs */
+  font-weight: 500; /* Medium weight */
+  color: var(--text-primary); /* Dark coffee brown for emphasis */
+  margin-bottom: 1rem; /* Space below the sentence */
+} /* Ends the .lead-subtitle rule */
+
+.about-text { /* Styles the About Me paragraphs */
+  color: var(--text-secondary); /* Medium mocha brown color */
+  margin-bottom: 1rem; /* Space between paragraphs */
+  font-size: 0.98rem; /* Comfortable reading size */
+} /* Ends the .about-text rule */
+
+.hero-actions { /* Row holding the hero CTA buttons */
+  display: flex; /* Lines buttons up horizontally */
+  flex-wrap: wrap; /* Lets buttons wrap to a new line on small phones */
+  gap: 0.85rem; /* Space between buttons */
+  margin-top: 1.75rem; /* Space above the button row */
+} /* Ends the .hero-actions rule */
+
+/* =========================================================
+   Sections, Headers & Cards
+   ========================================================= */
+.section { /* Standard vertical padding for content sections */
+  padding: 4rem 0; /* Top and bottom spacing */
+} /* Ends the .section rule */
+
+.section-tinted { /* Alternating oat-colored background section */
+  background-color: var(--bg-tinted); /* Soft oat background */
+  border-top: 1px solid var(--border); /* Thin top divider line */
+  border-bottom: 1px solid var(--border); /* Thin bottom divider line */
+} /* Ends the .section-tinted rule */
+
+.page-header { /* Top banner area used on subpages (Skills, Projects, Contact) */
+  padding: 3.5rem 0 2.5rem; /* Top and bottom spacing */
+  background-color: var(--bg-tinted); /* Soft oat background */
+  border-bottom: 1px solid var(--border); /* Thin bottom divider line */
+} /* Ends the .page-header rule */
+
+.page-header h1 { /* Styles the main title inside subpage headers */
+  font-size: clamp(2rem, 3.5vw, 2.75rem); /* Scales title size smoothly across screen sizes */
+  margin-bottom: 0.75rem; /* Space below the title */
+} /* Ends the page-header h1 rule */
+
+.page-subtitle { /* Styles the subtitle inside subpage headers */
+  max-width: 640px; /* Limits line width so it's easy to read */
+  color: var(--text-secondary); /* Medium mocha brown color */
+  font-size: 1.05rem; /* Slightly larger intro text */
+} /* Ends the .page-subtitle rule */
+
+.section-header { /* Wrapper for section titles */
+  margin-bottom: 2.25rem; /* Space between the section title and cards below */
+} /* Ends the .section-header rule */
+
+.section-header h2 { /* Styles section headings */
+  font-size: 1.85rem; /* Heading size */
+} /* Ends the section-header h2 rule */
+
+.grid-2 { /* Reusable 2-column layout */
+  display: grid; /* Uses CSS Grid */
+  grid-template-columns: repeat(2, 1fr); /* Creates 2 equal-width columns */
+  gap: 1.75rem; /* Space between columns/rows */
+} /* Ends the .grid-2 rule */
+
+.grid-3 { /* Reusable 3-column layout */
+  display: grid; /* Uses CSS Grid */
+  grid-template-columns: repeat(3, 1fr); /* Creates 3 equal-width columns */
+  gap: 1.5rem; /* Space between columns/rows */
+} /* Ends the .grid-3 rule */
+
+.grid-4 { /* Reusable 4-column layout */
+  display: grid; /* Uses CSS Grid */
+  grid-template-columns: repeat(4, 1fr); /* Creates 4 equal-width columns */
+  gap: 1.25rem; /* Space between columns/rows */
+} /* Ends the .grid-4 rule */
+
+.card { /* Standard white/ivory card box used across the site */
+  background-color: var(--surface); /* Warm off-white fill */
+  border: 1px solid var(--border); /* Thin beige border */
+  border-radius: var(--radius-md); /* Medium rounded corners */
+  padding: 1.75rem; /* Inner breathing room around card content */
+  box-shadow: var(--shadow-sm); /* Subtle shadow underneath */
+} /* Ends the .card rule */
+
+.card-heading { /* Heading inside a card with a bottom divider line */
+  font-size: 1.3rem; /* Title size */
+  margin-bottom: 0.85rem; /* Space below the divider line */
+  padding-bottom: 0.65rem; /* Space between text and the divider line */
+  border-bottom: 1px solid var(--border); /* Thin line separating the title from card content */
+} /* Ends the .card-heading rule */
+
+.card-desc { /* Description text inside cards */
+  color: var(--text-secondary); /* Medium mocha brown color */
+  font-size: 0.93rem; /* Slightly compact text size */
+  margin-bottom: 1.15rem; /* Space below description */
+} /* Ends the .card-desc rule */
+
+/* Timeline */
+.timeline-list { /* Vertical list holding education or experience entries */
+  display: flex; /* Uses flexbox */
+  flex-direction: column; /* Stacks timeline entries top-to-bottom */
+  gap: 1.25rem; /* Space between timeline items */
+} /* Ends the .timeline-list rule */
+
+.timeline-item { /* Individual entry in a timeline */
+  position: relative; /* Allows future positioning inside the item */
+  padding-left: 1rem; /* Space between the left vertical line and the text */
+  border-left: 2px solid var(--caramel); /* Draws the warm caramel timeline bar on the left */
+} /* Ends the .timeline-item rule */
+
+.timeline-date { /* Date text above each timeline entry */
+  display: block; /* Places the date on its own line */
+  font-size: 0.78rem; /* Small label size */
+  font-weight: 600; /* Semi-bold */
+  color: var(--accent); /* Chestnut brown color */
+  text-transform: uppercase; /* All capital letters */
+  letter-spacing: 0.03em; /* Slight extra letter spacing */
+  margin-bottom: 0.2rem; /* Tiny gap before the title */
+} /* Ends the .timeline-date rule */
+
+.timeline-item h4 { /* Role or degree name inside a timeline item */
+  font-family: 'Inter', sans-serif; /* Switches to Inter font for cleaner readability in lists */
+  font-size: 1rem; /* Standard title size */
+  font-weight: 600; /* Semi-bold */
+  margin-bottom: 0.15rem; /* Small gap before the school/company name */
+} /* Ends the timeline h4 rule */
+
+.timeline-org { /* School or organization name inside a timeline item */
+  font-size: 0.9rem; /* Slightly smaller text */
+  color: var(--text-secondary); /* Medium mocha brown color */
+} /* Ends the .timeline-org rule */
+
+.highlight-card .stat-label { /* Small category label on the Home page highlight cards */
+  display: inline-block; /* Lets us add bottom margin */
+  font-size: 0.78rem; /* Small label size */
+  font-weight: 600; /* Semi-bold */
+  color: var(--caramel); /* Warm caramel color */
+  text-transform: uppercase; /* All capital letters */
+  letter-spacing: 0.04em; /* Slightly wider letter spacing */
+  margin-bottom: 0.45rem; /* Space before card heading */
+} /* Ends the .stat-label rule */
+
+.highlight-card h3 { /* Title inside highlight cards */
+  font-size: 1.2rem; /* Heading size */
+  margin-bottom: 0.5rem; /* Space before paragraph */
+} /* Ends the highlight-card h3 rule */
+
+.highlight-card p { /* Paragraph inside highlight cards */
+  font-size: 0.92rem; /* Compact body size */
+  color: var(--text-secondary); /* Medium mocha brown color */
+} /* Ends the highlight-card p rule */
+
+/* =========================================================
+   Tags & Certifications (skills.html)
+   ========================================================= */
+.tag-list { /* Wraps multiple skill or tech chips together */
+  display: flex; /* Uses flexbox */
+  flex-wrap: wrap; /* Moves chips to the next line when out of space */
+  gap: 0.5rem; /* Space between chips */
+} /* Ends the .tag-list rule */
+
+.tag { /* Individual skill or technology chip */
+  font-size: 0.82rem; /* Small text size */
+  font-weight: 500; /* Medium weight */
+  background-color: var(--bg-tinted); /* Soft oat fill */
+  color: var(--text-primary); /* Dark coffee brown text */
+  border: 1px solid var(--border); /* Thin beige border */
+  padding: 0.32rem 0.72rem; /* Inner pill spacing */
+  border-radius: 6px; /* Slightly rounded corners */
+} /* Ends the .tag rule */
+
+.cert-card { /* Layout for certification cards */
+  display: flex; /* Uses flexbox */
+  flex-direction: column; /* Stacks issuer, title, and description vertically */
+  gap: 0.55rem; /* Even vertical spacing between items */
+} /* Ends the .cert-card rule */
+
+.cert-issuer { /* Issuer label at the top of a certification card */
+  font-size: 0.78rem; /* Small label size */
+  font-weight: 600; /* Semi-bold */
+  color: var(--accent); /* Chestnut brown color */
+  text-transform: uppercase; /* All capital letters */
+  letter-spacing: 0.04em; /* Wide letter spacing */
+} /* Ends the .cert-issuer rule */
+
+.cert-card h3 { /* Certificate title */
+  font-size: 1.15rem; /* Heading size */
+} /* Ends the cert-card h3 rule */
+
+.cert-card p { /* Certificate description */
+  font-size: 0.9rem; /* Compact text size */
+  color: var(--text-secondary); /* Medium mocha brown color */
+} /* Ends the cert-card p rule */
+
+.lang-card h4 { /* Spoken language name on Skills page */
+  font-family: 'Inter', sans-serif; /* Uses clean sans-serif font */
+  font-size: 1rem; /* Standard title size */
+  margin-bottom: 0.25rem; /* Small gap before fluency text */
+} /* Ends the lang-card h4 rule */
+
+.lang-card p { /* Spoken language fluency level */
+  font-size: 0.86rem; /* Smaller text */
+  color: var(--text-secondary); /* Medium mocha brown color */
+} /* Ends the lang-card p rule */
+
+/* =========================================================
+   Projects Page (project.html)
+   ========================================================= */
+.filter-bar { /* Row holding the project category filter buttons */
+  display: flex; /* Uses flexbox */
+  flex-wrap: wrap; /* Wraps filter buttons onto a second line on small phones */
+  gap: 0.65rem; /* Space between buttons */
+  margin-top: 1.75rem; /* Space above the filter bar */
+} /* Ends the .filter-bar rule */
+
+.filter-btn { /* Individual filter pill button */
+  background-color: var(--surface); /* Warm off-white background */
+  color: var(--text-secondary); /* Medium mocha brown text */
+  border: 1px solid var(--border); /* Thin beige border */
+  padding: 0.5rem 1.05rem; /* Pill padding */
+  border-radius: 999px; /* Fully rounded pill shape */
+  font-family: 'Inter', sans-serif; /* Uses Inter font */
+  font-size: 0.88rem; /* Text size */
+  font-weight: 500; /* Medium weight */
+  cursor: pointer; /* Hand cursor on hover */
+  transition: all 0.2s ease; /* Smooth color transitions */
+} /* Ends the .filter-btn rule */
+
+.filter-btn:hover { /* Hover state for filter buttons */
+  border-color: var(--accent); /* Turns border chestnut brown */
+  color: var(--accent); /* Turns text chestnut brown */
+} /* Ends the filter-btn hover rule */
+
+.filter-btn.active { /* Selected filter button */
+  background-color: var(--accent); /* Solid chestnut brown fill */
+  color: #FFFDFB; /* Warm white text */
+  border-color: var(--accent); /* Matching border color */
+} /* Ends the active filter-btn rule */
+
+.projects-grid { /* Two-column grid for project cards */
+  display: grid; /* Uses CSS Grid */
+  grid-template-columns: repeat(2, 1fr); /* 2 equal-width columns */
+  gap: 2rem; /* Space between project cards */
+} /* Ends the .projects-grid rule */
+
+.project-card { /* Special card layout for projects with top colored banners */
+  padding: 0; /* Removes default .card padding so the banner reaches the card edges */
+  overflow: hidden; /* Clips the banner corners cleanly inside the rounded card */
+  display: flex; /* Uses flexbox */
+  flex-direction: column; /* Stacks banner on top and card body below */
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Smooth lift animation on hover */
+} /* Ends the .project-card rule */
+
+.project-card:hover { /* Hover effect for project cards */
+  transform: translateY(-3px); /* Gently lifts card up by 3px */
+  box-shadow: var(--shadow-md); /* Makes the shadow slightly deeper */
+} /* Ends the project-card hover rule */
+
+.project-card[hidden] { /* Ensures filtered-out project cards disappear */
+  display: none; /* Hides cards that have the HTML "hidden" attribute */
+} /* Ends the hidden project-card rule */
+
+.project-banner { /* Colored header block at the top of each project card */
+  padding: 1.65rem 1.75rem; /* Inner banner spacing */
+  color: #FFFDFB; /* Light cream text so it stands out on dark brown banners */
+  border-bottom: 1px solid var(--border); /* Thin border below the banner */
+} /* Ends the .project-banner rule */
+
+/* Warm earthy tonal gradients per project */
+.banner-kavala { /* Gradient color for Kavala banner */
+  background: linear-gradient(135deg, #4E3524 0%, #6B4C35 100%); /* Diagonal dark coffee brown gradient */
+} /* Ends .banner-kavala */
+
+.banner-canibunk { /* Gradient color for CanIBunk banner */
+  background: linear-gradient(135deg, #3B281E 0%, #7C4A2D 100%); /* Diagonal espresso-to-chestnut gradient */
+} /* Ends .banner-canibunk */
+
+.banner-snap { /* Gradient color for SnapScramble banner */
+  background: linear-gradient(135deg, #6E4730 0%, #9E6847 100%); /* Diagonal warm sienna gradient */
+} /* Ends .banner-snap */
+
+.banner-drone { /* Gradient color for Dropy Drone banner */
+  background: linear-gradient(135deg, #4A372B 0%, #785B48 100%); /* Diagonal earthy umber gradient */
+} /* Ends .banner-drone */
+
+.banner-tripster { /* Gradient color for Tripster banner */
+  background: linear-gradient(135deg, #5C3D2E 0%, #8C6249 100%); /* Diagonal roasted cocoa gradient */
+} /* Ends .banner-tripster */
+
+.project-tag { /* Translucent pill badge inside project banners */
+  display: inline-block; /* Lets us set padding and bottom margin */
+  font-size: 0.74rem; /* Small text */
+  font-weight: 600; /* Semi-bold */
+  text-transform: uppercase; /* All capital letters */
+  letter-spacing: 0.05em; /* Wide letter spacing */
+  background-color: rgba(255, 253, 251, 0.16); /* Semi-transparent white tint */
+  padding: 0.25rem 0.65rem; /* Inner pill padding */
+  border-radius: 999px; /* Pill shape */
+  margin-bottom: 0.75rem; /* Space below badge */
+} /* Ends .project-tag */
+
+.banner-title { /* Big project name inside the colored banner */
+  font-size: 1.65rem; /* Large title size */
+  font-weight: 700; /* Bold weight */
+  color: #FFFDFB; /* Warm white text */
+} /* Ends .banner-title */
+
+.banner-tagline { /* Short slogan under the banner title */
+  font-size: 0.88rem; /* Smaller text */
+  opacity: 0.88; /* Slightly softer white so the title stands out more */
+  margin-top: 0.2rem; /* Tiny gap above tagline */
+} /* Ends .banner-tagline */
+
+.project-body { /* Lower white/ivory content area inside a project card */
+  padding: 1.65rem 1.75rem 1.85rem; /* Inner card padding */
+  display: flex; /* Uses flexbox */
+  flex-direction: column; /* Stacks title, text, tags, and link button vertically */
+  flex: 1; /* Stretches body so cards side by side stay equal height */
+} /* Ends .project-body */
+
+.project-body h3 { /* Full project title inside card body */
+  font-size: 1.22rem; /* Heading size */
+  margin-bottom: 0.65rem; /* Space below heading */
+} /* Ends project-body h3 */
+
+.project-body p { /* Project summary paragraph */
+  font-size: 0.93rem; /* Body text size */
+  color: var(--text-secondary); /* Medium mocha brown color */
+  margin-bottom: 1.25rem; /* Space below description */
+  flex: 1; /* Pushes tags and buttons neatly to the bottom of the card */
+} /* Ends project-body p */
+
+.project-links { /* Bottom row holding repository/profile buttons */
+  margin-top: 1.25rem; /* Space above the divider line */
+  padding-top: 1rem; /* Space below the divider line */
+  border-top: 1px solid var(--border); /* Thin line separating the button from tags */
+} /* Ends .project-links */
+
+/* =========================================================
+   Contact & Map Page (contact.html)
+   ========================================================= */
+.contact-grid { /* Two-column layout on the Contact page */
+  display: grid; /* Uses CSS Grid */
+  grid-template-columns: 1fr 1.2fr; /* Makes the inquiry form column slightly wider than the info column */
+  gap: 2rem; /* Space between columns */
+  align-items: start; /* Keeps both columns aligned at the top */
+} /* Ends .contact-grid */
+
+.contact-info-col { /* Left column holding Direct Contact and Map cards */
+  display: flex; /* Uses flexbox */
+  flex-direction: column; /* Stacks the two cards vertically */
+  gap: 1.5rem; /* Space between the two cards */
+} /* Ends .contact-info-col */
+
+.contact-list { /* List of contact details */
+  list-style: none; /* Removes bullet points */
+  display: flex; /* Uses flexbox */
+  flex-direction: column; /* Stacks contact rows vertically */
+  gap: 0.95rem; /* Space between each contact row */
+} /* Ends .contact-list */
+
+.contact-list li { /* Each contact row (e.g., Email, Phone) */
+  display: flex; /* Uses flexbox */
+  flex-direction: column; /* Puts the label above the value/link */
+  gap: 0.15rem; /* Tiny gap between label and value */
+} /* Ends .contact-list li */
+
+.contact-label { /* Small label above each contact detail */
+  font-size: 0.76rem; /* Small text */
+  font-weight: 600; /* Semi-bold */
+  text-transform: uppercase; /* All capital letters */
+  letter-spacing: 0.04em; /* Wide letter spacing */
+  color: var(--text-muted); /* Soft taupe color */
+} /* Ends .contact-label */
+
+.contact-list a { /* Clickable links inside the contact list */
+  color: var(--accent); /* Chestnut brown link color */
+  font-weight: 500; /* Medium thickness */
+} /* Ends .contact-list a */
+
+.contact-list a:hover { /* Hover state for contact links */
+  text-decoration: underline; /* Shows an underline on hover */
+} /* Ends .contact-list a:hover */
+
+.map-caption { /* Short text above the Google Map */
+  font-size: 0.88rem; /* Slightly smaller text */
+  color: var(--text-secondary); /* Medium mocha brown */
+  margin-bottom: 0.9rem; /* Space before the map */
+} /* Ends .map-caption */
+
+.map-wrapper { /* Frame around the embedded Google Map */
+  border-radius: var(--radius-sm); /* Rounded corners */
+  overflow: hidden; /* Clips the map's square edges to match the rounded corners */
+  border: 1px solid var(--border); /* Thin beige border */
+} /* Ends .map-wrapper */
+
+/* Inquiry Form */
+.form-group { /* Container for one form label, input box, and error text */
+  margin-bottom: 1.15rem; /* Space below each form field */
+} /* Ends .form-group */
+
+.form-group label { /* Field label above each input */
+  display: block; /* Places the label on its own line */
+  font-size: 0.88rem; /* Label size */
+  font-weight: 600; /* Semi-bold */
+  margin-bottom: 0.4rem; /* Small gap before the input box */
+  color: var(--text-primary); /* Dark coffee brown */
+} /* Ends .form-group label */
+
+.form-group input, /* Styles text and email input boxes */
+.form-group select, /* Styles dropdown menus */
+.form-group textarea { /* Styles multi-line message boxes */
+  width: 100%; /* Stretches input across full width of the form */
+  font-family: 'Inter', sans-serif; /* Uses Inter font inside inputs */
+  font-size: 0.95rem; /* Text size */
+  color: var(--text-primary); /* Dark coffee brown typed text */
+  background-color: var(--bg-primary); /* Soft cream fill inside boxes */
+  border: 1px solid var(--border); /* Thin beige border */
+  border-radius: var(--radius-sm); /* Rounded corners */
+  padding: 0.7rem 0.9rem; /* Inner typing space */
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; /* Smooth highlight when clicked */
+} /* Ends input/select/textarea base styling */
+
+.form-group input:focus, /* When clicking/typing inside an input box */
+.form-group select:focus, /* When selecting a dropdown option */
+.form-group textarea:focus { /* When clicking/typing inside the message box */
+  outline: none; /* Removes default browser blue outline */
+  border-color: var(--accent); /* Changes border to chestnut brown */
+  background-color: var(--surface); /* Brightens box background slightly */
+  box-shadow: 0 0 0 3px rgba(124, 74, 45, 0.14); /* Adds a soft brown glow ring around the focused box */
+} /* Ends focus styling */
+
+.error-msg { /* Red error text shown under invalid form fields */
+  display: block; /* Places error text on its own line */
+  color: #B91C1C; /* Clear red error color */
+  font-size: 0.8rem; /* Small text size */
+  margin-top: 0.3rem; /* Small gap above error text */
+  min-height: 1rem; /* Keeps space reserved so the form doesn't jump when errors appear */
+} /* Ends .error-msg */
+
+.success-banner { /* Confirmation box shown after submitting a valid form */
+  margin-top: 1.15rem; /* Space above banner */
+  padding: 0.95rem 1.1rem; /* Inner banner spacing */
+  border-radius: var(--radius-sm); /* Rounded corners */
+  background-color: #EFE6DC; /* Warm sand background */
+  border: 1px solid var(--caramel); /* Caramel border */
+  color: var(--text-primary); /* Dark coffee brown text */
+  font-size: 0.92rem; /* Message size */
+  font-weight: 500; /* Medium weight */
+} /* Ends .success-banner */
+
+/* =========================================================
+   Footer
+   ========================================================= */
+.footer { /* Bottom bar shown on every page */
+  background-color: var(--bg-tinted); /* Soft oat background */
+  border-top: 1px solid var(--border); /* Thin top divider line */
+  padding: 1.75rem 0; /* Top and bottom spacing */
+  margin-top: auto; /* Helps keep footer anchored at the bottom */
+} /* Ends .footer */
+
+.footer-content { /* Layout wrapper inside the footer */
+  display: flex; /* Lines up copyright and links side by side */
+  flex-wrap: wrap; /* Wraps onto two lines on narrow phones */
+  justify-content: space-between; /* Pushes copyright left and links right */
+  align-items: center; /* Vertically centers footer items */
+  gap: 1rem; /* Space if wrapped onto multiple lines */
+  font-size: 0.9rem; /* Footer text size */
+  color: var(--text-secondary); /* Medium mocha brown color */
+} /* Ends .footer-content */
+
+.footer-links { /* Groups the footer links together */
+  display: flex; /* Lines up links horizontally */
+  gap: 1.5rem; /* Space between each link */
+} /* Ends .footer-links */
+
+.footer-links a:hover { /* Hover state for footer links */
+  color: var(--accent); /* Turns link chestnut brown */
+} /* Ends .footer-links hover */
+
+/* =========================================================
+   Responsive Breakpoints
+   ========================================================= */
+@media (max-width: 900px) { /* Styles applied on tablets and smaller screens (900px wide or less) */
+  .hero-grid, /* Selects the Home intro grid */
+  .grid-2, /* Selects all 2-column grids */
+  .projects-grid, /* Selects the projects grid */
+  .contact-grid { /* Selects the contact page grid */
+    grid-template-columns: 1fr; /* Stacks 2-column layouts into a single vertical column */
+  } /* Ends single-column stacking rule */
+
+  .grid-3 { /* Selects 3-column grids */
+    grid-template-columns: repeat(2, 1fr); /* Changes 3 columns into 2 columns on tablets */
+  } /* Ends .grid-3 tablet rule */
+
+  .grid-4 { /* Selects 4-column grids */
+    grid-template-columns: repeat(2, 1fr); /* Changes 4 columns into 2 columns on tablets */
+  } /* Ends .grid-4 tablet rule */
+} /* Ends tablet breakpoint */
+
+@media (max-width: 720px) { /* Styles applied on phones (720px wide or less) */
+  .nav-toggle { /* Selects the hamburger menu button */
+    display: flex; /* Makes the hamburger icon visible on phones */
+  } /* Ends mobile .nav-toggle rule */
+
+  .nav-links { /* Selects the navigation links menu on phones */
+    display: none; /* Hides the desktop horizontal menu by default */
+    position: absolute; /* Positions the mobile menu right below the navbar */
+    top: 100%; /* Starts directly below the bottom edge of the navbar */
+    left: 0; /* Stretches to left edge of screen */
+    right: 0; /* Stretches to right edge of screen */
+    flex-direction: column; /* Stacks menu links top-to-bottom */
+    align-items: flex-start; /* Aligns menu links to the left */
+    gap: 1rem; /* Space between vertical menu links */
+    padding: 1.25rem 1.5rem; /* Inner dropdown padding */
+    background-color: var(--bg-primary); /* Warm cream dropdown background */
+    border-bottom: 1px solid var(--border); /* Thin bottom border */
+    box-shadow: var(--shadow-md); /* Soft shadow below the open dropdown */
+  } /* Ends mobile .nav-links rule */
+
+  .nav-links.nav-open { /* Added when the mobile menu is opened */
+    display: flex; /* Shows the vertical dropdown menu */
+  } /* Ends .nav-links.nav-open rule */
+
+  .grid-3, /* Selects 3-column grids on phones */
+  .grid-4 { /* Selects 4-column grids on phones */
+    grid-template-columns: 1fr; /* Stacks all cards into 1 column on phones */
+  } /* Ends mobile single-column rule */
+} /* Ends phone breakpoint */

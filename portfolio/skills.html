@@ -1,0 +1,185 @@
+<!DOCTYPE html> <!-- Tells the browser this is an HTML5 web page -->
+<html lang="en"> <!-- Starts the web page and sets the language to English -->
+<head> <!-- Holds behind-the-scenes page info (title, fonts, CSS) -->
+  <meta charset="UTF-8" /> <!-- Lets the page display all standard letters and symbols -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Makes the page resize nicely on phones and tablets -->
+  <title>Skills & Certifications | Alvina Aju</title> <!-- Sets the text shown on the browser tab -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" /> <!-- Connects early to Google Fonts to load faster -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> <!-- Connects early to Google's font file server -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" /> <!-- Loads the Fraunces and Inter fonts -->
+  <link rel="stylesheet" href="style.css" /> <!-- Connects our design and color file (style.css) -->
+</head> <!-- Ends the head section -->
+<body> <!-- Starts everything visible on the web page -->
+  <nav class="navbar"> <!-- Creates the sticky top navigation bar -->
+    <div class="nav-container"> <!-- Keeps navbar items centered and neatly spaced -->
+      <a href="index.html" class="nav-brand">Alvina Aju<span class="brand-dot">.</span></a> <!-- Brand logo linking to Home, with a colored dot -->
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"> <!-- Mobile hamburger menu button -->
+        <span></span> <!-- Top bar of the hamburger icon -->
+        <span></span> <!-- Middle bar of the hamburger icon -->
+        <span></span> <!-- Bottom bar of the hamburger icon -->
+      </button> <!-- Ends the mobile menu button -->
+      <ul class="nav-links"> <!-- List of navigation menu links -->
+        <li><a href="index.html">Home</a></li> <!-- Link to Home page -->
+        <li><a href="skills.html" class="active">Skills &amp; Certifications</a></li> <!-- Link to Skills & Certifications (highlighted as active) -->
+        <li><a href="project.html">Projects</a></li> <!-- Link to Projects page -->
+        <li><a href="contact.html">Contact</a></li> <!-- Link to Contact page -->
+      </ul> <!-- Ends the navigation links list -->
+    </div> <!-- Ends the navbar inner container -->
+  </nav> <!-- Ends the navigation bar -->
+
+  <main> <!-- Holds the main content of this page -->
+    <section class="page-header"> <!-- Top tinted header banner for this page -->
+      <div class="container"> <!-- Centers the header text -->
+        <span class="section-eyebrow">Capabilities</span> <!-- Small uppercase pill label -->
+        <h1>Skills &amp; Certifications</h1> <!-- Main page title -->
+        <p class="page-subtitle"> <!-- Starts the subtitle under the title -->
+          Core programming foundations, full-stack web &amp; mobile development, and verified credentials in AI/ML. <!-- Summarizes what this page covers -->
+        </p> <!-- Ends the subtitle -->
+      </div> <!-- Ends the header container -->
+    </section> <!-- Ends the page header banner -->
+
+    <!-- TECHNICAL SKILLS -->
+    <section class="section"> <!-- Section listing your technical skills -->
+      <div class="container"> <!-- Centers the section content -->
+        <div class="section-header"> <!-- Holds the section title -->
+          <h2>Technical Toolkit</h2> <!-- Section title -->
+        </div> <!-- Ends the section header -->
+
+        <div class="grid-2"> <!-- Places skill category cards in 2 columns -->
+          <div class="card"> <!-- Card 1: Languages & Core CS -->
+            <h3 class="card-heading">Languages &amp; Core CS</h3> <!-- Card title with a bottom line -->
+            <p class="card-desc">Strong foundation in algorithmic problem-solving, object-oriented design, and structured programming.</p> <!-- Short description of these skills -->
+            <div class="tag-list"> <!-- Wraps skill chips neatly -->
+              <span class="tag">Python</span> <!-- Skill chip -->
+              <span class="tag">Java</span> <!-- Skill chip -->
+              <span class="tag">C</span> <!-- Skill chip -->
+              <span class="tag">JavaScript (ES6+)</span> <!-- Skill chip -->
+              <span class="tag">Data Structures &amp; Algorithms</span> <!-- Skill chip -->
+              <span class="tag">Object-Oriented Programming</span> <!-- Skill chip -->
+            </div> <!-- Ends the skill chips list -->
+          </div> <!-- Ends Card 1 -->
+
+          <div class="card"> <!-- Card 2: Web & App Development -->
+            <h3 class="card-heading">Web &amp; App Development</h3> <!-- Card title with a bottom line -->
+            <p class="card-desc">Designing responsive, accessible interfaces and full-stack web &amp; Android applications.</p> <!-- Short description of these skills -->
+            <div class="tag-list"> <!-- Wraps skill chips neatly -->
+              <span class="tag">HTML5 &amp; CSS3</span> <!-- Skill chip -->
+              <span class="tag">React</span> <!-- Skill chip -->
+              <span class="tag">Next.js 14</span> <!-- Skill chip -->
+              <span class="tag">Tailwind CSS</span> <!-- Skill chip -->
+              <span class="tag">MERN Stack</span> <!-- Skill chip -->
+              <span class="tag">Android Development</span> <!-- Skill chip -->
+              <span class="tag">Progressive Web Apps (PWA)</span> <!-- Skill chip -->
+            </div> <!-- Ends the skill chips list -->
+          </div> <!-- Ends Card 2 -->
+
+          <div class="card"> <!-- Card 3: AI, Machine Learning & Bots -->
+            <h3 class="card-heading">AI, Machine Learning &amp; Bots</h3> <!-- Card title with a bottom line -->
+            <p class="card-desc">Applied ML model workflows, subagent architectures, and conversational automation.</p> <!-- Short description of these skills -->
+            <div class="tag-list"> <!-- Wraps skill chips neatly -->
+              <span class="tag">Machine Learning</span> <!-- Skill chip -->
+              <span class="tag">AI Subagents</span> <!-- Skill chip -->
+              <span class="tag">Telegram Bot API</span> <!-- Skill chip -->
+              <span class="tag">WhatsApp Bot Workflows</span> <!-- Skill chip -->
+              <span class="tag">Prompt Engineering</span> <!-- Skill chip -->
+            </div> <!-- Ends the skill chips list -->
+          </div> <!-- Ends Card 3 -->
+
+          <div class="card"> <!-- Card 4: Backend, Databases & Soft Skills -->
+            <h3 class="card-heading">Backend, Databases &amp; Soft Skills</h3> <!-- Card title with a bottom line -->
+            <p class="card-desc">Cloud data persistence, version control, and community leadership.</p> <!-- Short description of these skills -->
+            <div class="tag-list"> <!-- Wraps skill chips neatly -->
+              <span class="tag">Supabase PostgreSQL</span> <!-- Skill chip -->
+              <span class="tag">Supabase Auth</span> <!-- Skill chip -->
+              <span class="tag">Git &amp; GitHub</span> <!-- Skill chip -->
+              <span class="tag">UI/UX Design</span> <!-- Skill chip -->
+              <span class="tag">Public Speaking</span> <!-- Skill chip -->
+              <span class="tag">Technical Mentorship</span> <!-- Skill chip -->
+            </div> <!-- Ends the skill chips list -->
+          </div> <!-- Ends Card 4 -->
+        </div> <!-- Ends the 2-column grid -->
+      </div> <!-- Ends the section container -->
+    </section> <!-- Ends the Technical Skills section -->
+
+    <!-- CERTIFICATIONS -->
+    <section class="section section-tinted"> <!-- Tinted background section for certifications -->
+      <div class="container"> <!-- Centers the content -->
+        <div class="section-header"> <!-- Holds the small label and section title -->
+          <span class="section-eyebrow">Verified Credentials</span> <!-- Small uppercase pill label -->
+          <h2>Certifications</h2> <!-- Section title -->
+        </div> <!-- Ends the section header -->
+
+        <div class="grid-3"> <!-- Places certification cards in 3 columns -->
+          <article class="card cert-card"> <!-- First certification card -->
+            <span class="cert-issuer">NASA Space Apps &middot; AJCE</span> <!-- Organization that issued the certificate -->
+            <h3>Certificate of Participation &ndash; NASA Space Apps Challenge 2025</h3> <!-- Certificate name -->
+            <p>Collaborated in an intensive global hackathon solving space and Earth-science problem statements.</p> <!-- Short summary of what you did -->
+          </article> <!-- Ends first certification card -->
+
+          <article class="card cert-card"> <!-- Second certification card -->
+            <span class="cert-issuer">AI For All</span> <!-- Organization that issued the badge -->
+            <h3>AI Appreciate Badge</h3> <!-- Certificate/badge name -->
+            <p>Recognized for foundational literacy in artificial intelligence concepts, ethics, and real-world applications.</p> <!-- Short summary -->
+          </article> <!-- Ends second certification card -->
+
+          <article class="card cert-card"> <!-- Third certification card -->
+            <span class="cert-issuer">AI Engineering</span> <!-- Category/issuer label -->
+            <h3>Introduction to Subagents</h3> <!-- Course/certificate name -->
+            <p>Completed training on modular AI subagent orchestration, task delegation, and autonomous workflows.</p> <!-- Short summary -->
+          </article> <!-- Ends third certification card -->
+
+          <article class="card cert-card"> <!-- Fourth certification card -->
+            <span class="cert-issuer">Hands-on Training</span> <!-- Category label -->
+            <h3>AI/ML Workshop</h3> <!-- Workshop name -->
+            <p>Practical workshop covering supervised learning pipelines, data preprocessing, and model evaluation.</p> <!-- Short summary -->
+          </article> <!-- Ends fourth certification card -->
+
+          <article class="card cert-card"> <!-- Fifth certification card -->
+            <span class="cert-issuer">Programming Foundations</span> <!-- Category label -->
+            <h3>Python Basics</h3> <!-- Certificate name -->
+            <p>Certified proficiency in Python syntax, data structures, functions, and scripting fundamentals.</p> <!-- Short summary -->
+          </article> <!-- Ends fifth certification card -->
+        </div> <!-- Ends the 3-column grid -->
+      </div> <!-- Ends the section container -->
+    </section> <!-- Ends the Certifications section -->
+
+    <!-- SPOKEN LANGUAGES -->
+    <section class="section"> <!-- Section showing languages you speak -->
+      <div class="container"> <!-- Centers the content -->
+        <div class="section-header"> <!-- Holds the section title -->
+          <h2>Languages</h2> <!-- Section title -->
+        </div> <!-- Ends the section header -->
+        <div class="grid-4"> <!-- Places 4 language cards side by side -->
+          <div class="card lang-card"> <!-- Card for Malayalam -->
+            <h4>Malayalam</h4> <!-- Language name -->
+            <p>Native or Bilingual</p> <!-- Fluency level -->
+          </div> <!-- Ends Malayalam card -->
+          <div class="card lang-card"> <!-- Card for Hindi -->
+            <h4>Hindi</h4> <!-- Language name -->
+            <p>Native or Bilingual</p> <!-- Fluency level -->
+          </div> <!-- Ends Hindi card -->
+          <div class="card lang-card"> <!-- Card for English -->
+            <h4>English</h4> <!-- Language name -->
+            <p>Professional Working</p> <!-- Fluency level -->
+          </div> <!-- Ends English card -->
+          <div class="card lang-card"> <!-- Card for French -->
+            <h4>French</h4> <!-- Language name -->
+            <p>Elementary</p> <!-- Fluency level -->
+          </div> <!-- Ends French card -->
+        </div> <!-- Ends the 4-column grid -->
+      </div> <!-- Ends the section container -->
+    </section> <!-- Ends the Spoken Languages section -->
+  </main> <!-- Ends the main page content -->
+
+  <footer class="footer"> <!-- Bottom bar of the website -->
+    <div class="container footer-content"> <!-- Aligns copyright left and links right -->
+      <p>&copy; 2026 Alvina Aju &middot; Kottayam, Kerala</p> <!-- Copyright notice and location -->
+      <div class="footer-links"> <!-- Groups footer links together -->
+        <a href="https://www.linkedin.com/in/alvinaajuu" target="_blank" rel="noopener noreferrer">LinkedIn</a> <!-- Opens LinkedIn in a new tab -->
+        <a href="https://github.com/rkivealvii2112-hue" target="_blank" rel="noopener noreferrer">GitHub</a> <!-- Opens GitHub in a new tab -->
+        <a href="mailto:alvinaaju15@gmail.com">alvinaaju15@gmail.com</a> <!-- Opens email client to message you -->
+      </div> <!-- Ends footer links group -->
+    </div> <!-- Ends footer container -->
+  </footer> <!-- Ends the footer -->
+</body> <!-- Ends the visible page -->
+</html> <!-- Ends the HTML document -->

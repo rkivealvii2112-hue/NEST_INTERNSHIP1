@@ -1,0 +1,157 @@
+<!DOCTYPE html> <!-- Tells the browser this is an HTML5 web page -->
+<html lang="en"> <!-- Starts the web page and sets the language to English -->
+<head> <!-- Holds behind-the-scenes page info (title, fonts, CSS) -->
+  <meta charset="UTF-8" /> <!-- Lets the page display all standard letters and symbols -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Makes the page resize nicely on phones and tablets -->
+  <title>Contact | Alvina Aju</title> <!-- Sets the text shown on the browser tab -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" /> <!-- Connects early to Google Fonts to load faster -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> <!-- Connects early to Google's font file server -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" /> <!-- Loads the Fraunces and Inter fonts -->
+  <link rel="stylesheet" href="style.css" /> <!-- Connects our design and color file (style.css) -->
+</head> <!-- Ends the head section -->
+<body> <!-- Starts everything visible on the web page -->
+  <nav class="navbar"> <!-- Creates the sticky top navigation bar -->
+    <div class="nav-container"> <!-- Keeps navbar items centered and neatly spaced -->
+      <a href="index.html" class="nav-brand">Alvina Aju<span class="brand-dot">.</span></a> <!-- Brand logo linking to Home, with a colored dot -->
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"> <!-- Mobile hamburger menu button -->
+        <span></span> <!-- Top bar of the hamburger icon -->
+        <span></span> <!-- Middle bar of the hamburger icon -->
+        <span></span> <!-- Bottom bar of the hamburger icon -->
+      </button> <!-- Ends the mobile menu button -->
+      <ul class="nav-links"> <!-- List of navigation menu links -->
+        <li><a href="index.html">Home</a></li> <!-- Link to Home page -->
+        <li><a href="skills.html">Skills &amp; Certifications</a></li> <!-- Link to Skills & Certifications page -->
+        <li><a href="project.html">Projects</a></li> <!-- Link to Projects page -->
+        <li><a href="contact.html" class="active">Contact</a></li> <!-- Link to Contact page (highlighted as active) -->
+      </ul> <!-- Ends the navigation links list -->
+    </div> <!-- Ends the navbar inner container -->
+  </nav> <!-- Ends the navigation bar -->
+
+  <main> <!-- Holds the main content of this page -->
+    <section class="page-header"> <!-- Top tinted header banner for this page -->
+      <div class="container"> <!-- Centers the header text -->
+        <span class="section-eyebrow">Get in Touch</span> <!-- Small uppercase pill label -->
+        <h1>Contact &amp; Inquiries</h1> <!-- Main page title -->
+        <p class="page-subtitle"> <!-- Starts the subtitle under the title -->
+          Have a project idea, internship opportunity, hackathon collaboration, or speaking invite? Send a message below. <!-- Explains why someone should reach out -->
+        </p> <!-- Ends the subtitle -->
+      </div> <!-- Ends the header container -->
+    </section> <!-- Ends the page header banner -->
+
+    <section class="section"> <!-- Main contact section -->
+      <div class="container contact-grid"> <!-- Splits the section into two columns: info/map left, form right -->
+        <!-- Left Column: Direct Details + Map Iframe -->
+        <div class="contact-info-col"> <!-- Stacks the contact card and map card vertically -->
+          <div class="card"> <!-- Card showing direct ways to reach you -->
+            <h3 class="card-heading">Direct Contact</h3> <!-- Card title with a bottom line -->
+            <ul class="contact-list"> <!-- List of contact items -->
+              <li> <!-- Email row -->
+                <span class="contact-label">Email</span> <!-- Small uppercase label -->
+                <a href="mailto:alvinaaju15@gmail.com">alvinaaju15@gmail.com</a> <!-- Clickable email link -->
+              </li> <!-- Ends email row -->
+              <li> <!-- Phone row -->
+                <span class="contact-label">Phone</span> <!-- Small uppercase label -->
+                <a href="tel:+917025164794">+91 70251 64794</a> <!-- Clickable phone call link -->
+              </li> <!-- Ends phone row -->
+              <li> <!-- LinkedIn row -->
+                <span class="contact-label">LinkedIn</span> <!-- Small uppercase label -->
+                <a href="https://www.linkedin.com/in/alvinaajuu" target="_blank" rel="noopener noreferrer">linkedin.com/in/alvinaajuu &#8599;</a> <!-- Opens LinkedIn safely in a new tab -->
+              </li> <!-- Ends LinkedIn row -->
+              <li> <!-- GitHub row -->
+                <span class="contact-label">GitHub</span> <!-- Small uppercase label -->
+                <a href="https://github.com/rkivealvii2112-hue" target="_blank" rel="noopener noreferrer">github.com/rkivealvii2112-hue &#8599;</a> <!-- Opens GitHub safely in a new tab -->
+              </li> <!-- Ends GitHub row -->
+              <li> <!-- Address row -->
+                <span class="contact-label">Address</span> <!-- Small uppercase label -->
+                <span>Kakkatu (H), Pampady PO, Kottayam, Kerala, India</span> <!-- Home/mailing address text -->
+              </li> <!-- Ends address row -->
+            </ul> <!-- Ends the contact list -->
+          </div> <!-- Ends the Direct Contact card -->
+
+          <div class="card map-card"> <!-- Card holding an interactive Google Map -->
+            <h3 class="card-heading">Location</h3> <!-- Card title with a bottom line -->
+            <p class="map-caption">Pampady, Kottayam &amp; Amal Jyothi College of Engineering, Kerala</p> <!-- Short text explaining what the map shows -->
+            <div class="map-wrapper"> <!-- Rounded box that clips the map's corners neatly -->
+              <!-- Below iframe lines embed Google Maps:
+                   title = screen-reader description,
+                   src = Google Maps embed link for Pampady,
+                   width/height = map box size,
+                   style = removes the default border,
+                   allowfullscreen = lets users expand the map,
+                   loading="lazy" = loads map only when scrolled near,
+                   referrerpolicy = privacy rule for external embed -->
+              <iframe
+                title="Kottayam and Pampady Location Map"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31474.45348283451!2d76.62511535!3d9.56883145!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b062d543a74596b%3A0x60109248a89551e4!2sPampady%2C%20Kerala!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                width="100%"
+                height="260"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe> <!-- Ends the embedded Google Map -->
+            </div> <!-- Ends the map wrapper -->
+          </div> <!-- Ends the Location card -->
+        </div> <!-- Ends the left info/map column -->
+
+        <!-- Right Column: Raise an Inquiry Form -->
+        <div class="card form-card"> <!-- Card containing the message/inquiry form -->
+          <h3 class="card-heading">Raise an Inquiry</h3> <!-- Form card title -->
+          <p class="card-desc">Fill out the form below and I will get back to you soon.</p> <!-- Short instruction text -->
+
+          <form id="inquiryForm" novalidate> <!-- Starts the inquiry form (novalidate lets custom validation run instead of browser popups) -->
+            <div class="form-group"> <!-- Groups the Name label, input box, and error text -->
+              <label for="name">Full Name *</label> <!-- Label connected to the Name box -->
+              <input type="text" id="name" name="name" placeholder="Your name" required /> <!-- Required text box for visitor's name -->
+              <small class="error-msg" id="nameError"></small> <!-- Empty spot to show a red error message if Name is invalid -->
+            </div> <!-- Ends the Name field group -->
+
+            <div class="form-group"> <!-- Groups the Email label, input box, and error text -->
+              <label for="email">Email Address *</label> <!-- Label connected to the Email box -->
+              <input type="email" id="email" name="email" placeholder="you@example.com" required /> <!-- Required box expecting an email address -->
+              <small class="error-msg" id="emailError"></small> <!-- Empty spot to show an email error message -->
+            </div> <!-- Ends the Email field group -->
+
+            <div class="form-group"> <!-- Groups the Inquiry Category label and dropdown -->
+              <label for="inquiryType">Inquiry Category</label> <!-- Label connected to the dropdown menu -->
+              <select id="inquiryType" name="inquiryType"> <!-- Dropdown menu to pick the topic -->
+                <option value="Project Collaboration">Project Collaboration</option> <!-- Choice 1 -->
+                <option value="Internship / Opportunity">Internship / Opportunity</option> <!-- Choice 2 -->
+                <option value="Hackathon / Workshop">Hackathon / Workshop</option> <!-- Choice 3 -->
+                <option value="General Inquiry">General Inquiry</option> <!-- Choice 4 -->
+              </select> <!-- Ends the dropdown menu -->
+            </div> <!-- Ends the Inquiry Category field group -->
+
+            <div class="form-group"> <!-- Groups the Subject label, input box, and error text -->
+              <label for="subject">Subject *</label> <!-- Label connected to the Subject box -->
+              <input type="text" id="subject" name="subject" placeholder="Brief topic of your inquiry" required /> <!-- Required text box for the topic -->
+              <small class="error-msg" id="subjectError"></small> <!-- Empty spot to show a subject error message -->
+            </div> <!-- Ends the Subject field group -->
+
+            <div class="form-group"> <!-- Groups the Message label, text area, and error text -->
+              <label for="message">Message *</label> <!-- Label connected to the Message box -->
+              <textarea id="message" name="message" rows="5" placeholder="Share details about your project, timeline, or question..." required></textarea> <!-- Large 5-line text box for the message -->
+              <small class="error-msg" id="messageError"></small> <!-- Empty spot to show a message error -->
+            </div> <!-- Ends the Message field group -->
+
+            <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button> <!-- Full-width button that submits the form -->
+
+            <div id="formSuccess" class="success-banner" hidden></div> <!-- Hidden box to show a "Thank you!" message after sending -->
+          </form> <!-- Ends the inquiry form -->
+        </div> <!-- Ends the form card -->
+      </div> <!-- Ends the 2-column contact grid -->
+    </section> <!-- Ends the contact section -->
+  </main> <!-- Ends the main page content -->
+
+  <footer class="footer"> <!-- Bottom bar of the website -->
+    <div class="container footer-content"> <!-- Aligns copyright left and links right -->
+      <p>&copy; 2026 Alvina Aju &middot; Kottayam, Kerala</p> <!-- Copyright notice and location -->
+      <div class="footer-links"> <!-- Groups footer links together -->
+        <a href="https://www.linkedin.com/in/alvinaajuu" target="_blank" rel="noopener noreferrer">LinkedIn</a> <!-- Opens LinkedIn in a new tab -->
+        <a href="https://github.com/rkivealvii2112-hue" target="_blank" rel="noopener noreferrer">GitHub</a> <!-- Opens GitHub in a new tab -->
+        <a href="mailto:alvinaaju15@gmail.com">alvinaaju15@gmail.com</a> <!-- Opens email client to message you -->
+      </div> <!-- Ends footer links group -->
+    </div> <!-- Ends footer container -->
+  </footer> <!-- Ends the footer -->
+</body> <!-- Ends the visible page -->
+</html> <!-- Ends the HTML document -->

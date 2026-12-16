@@ -1,0 +1,139 @@
+<!DOCTYPE html> <!-- Tells the browser this is an HTML5 web page -->
+<html lang="en"> <!-- Starts the web page and sets the language to English -->
+<head> <!-- Holds behind-the-scenes page info (title, fonts, CSS) -->
+  <meta charset="UTF-8" /> <!-- Lets the page display all standard letters and symbols -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Makes the page resize nicely on phones and tablets -->
+ 
+  <title>Alvina Aju | Portfolio</title> <!-- Sets the text shown on the browser tab -->
+
+  <!-- Minimal Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" /> <!-- Connects early to Google Fonts to load faster -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> <!-- Connects early to Google's font file server -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" /> <!-- Loads Inter and Plus Jakarta Sans fonts -->
+
+  <link rel="stylesheet" href="style.css" /> <!-- Connects our design and color file (style.css) -->
+</head> <!-- Ends the head section -->
+<body> <!-- Starts everything visible on the web page -->
+  <nav class="navbar"> <!-- Creates the sticky top navigation bar -->
+    <div class="nav-container"> <!-- Keeps navbar items centered and spaced out -->
+      
+      <a href="index.html" class="nav-brand">Alvina Aju</a> <!-- Brand name linking back to the Home page -->
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"> <!-- Mobile hamburger menu button -->
+        <span></span> <!-- Top bar of the hamburger icon -->
+        <span></span> <!-- Middle bar of the hamburger icon -->
+        <span></span> <!-- Bottom bar of the hamburger icon -->
+      </button> <!-- Ends the mobile menu button -->
+
+      <ul class="nav-links"> <!-- List of navigation menu links -->
+        <li><a href="index.html" class="active">Home</a></li> <!-- Home link (currently marked active in this template) -->
+        <li><a href="skills.html">Skills &amp; Certifications</a></li> <!-- Link to Skills & Certifications page -->
+        <li><a href="project.html">Projects</a></li> <!-- Link to the active Projects page -->
+        <li><a href="contact.html">Contact</a></li> <!-- Link to Contact page -->
+      </ul> <!-- Ends the menu link list -->
+    </div> <!-- Ends the navbar inner container -->
+  </nav> <!-- Ends the navigation bar -->
+
+  <main> <!-- Holds the main content of this template page -->
+    <!-- HERO & ABOUT ME SECTION -->
+    <section class="hero-section"> <!-- Top welcome/intro section -->
+      <div class="container hero-grid"> <!-- Splits the section into two columns (photo + text) -->
+        
+        <!-- Left Column: Profile Photo -->
+        <div class="hero-image-wrapper"> <!-- Left column holding the profile photo -->
+          <!-- FILL IN: Save your photo inside an 'assets' folder as 'profile.jpg' -->
+          <!-- Below image tag lines: src = photo file path, alt = backup text if image fails, class = square photo styling -->
+          <img 
+            src="assets/profile.jpg" 
+            alt="Profile photo" 
+            class="profile-photo" 
+          /> <!-- Displays the profile picture -->
+        </div> <!-- Ends the left photo column -->
+
+        <!-- Right Column: About Me -->
+        <div class="hero-content"> <!-- Right column holding bio placeholders and buttons -->
+          <!-- FILL IN: Short role/status tag (e.g., B.Tech CSE Student) -->
+          <span class="badge"><!-- Add your role or tagline here --></span> <!-- Empty pill badge placeholder for your role -->
+
+          <!-- FILL IN: Main Greeting / Name -->
+          <h1>Hi, I'm <!-- Add your name here -->.</h1> <!-- Main greeting heading with a name placeholder -->
+
+          <!-- FILL IN: About Me Paragraph 1 (Who you are & what you study) -->
+          <p class="about-text"> <!-- Starts the first placeholder bio paragraph -->
+            <!-- Write 2–3 sentences introducing yourself, your degree, and your college -->
+          </p> <!-- Ends the first placeholder paragraph -->
+
+          <!-- FILL IN: About Me Paragraph 2 (What you build, enjoy, or are currently exploring) -->
+          <p class="about-text"> <!-- Starts the second placeholder bio paragraph -->
+            <!-- Write 2–3 sentences about your technical interests, hackathons, or leadership roles -->
+          </p> <!-- Ends the second placeholder paragraph -->
+
+          <!-- Navigation & Social Buttons -->
+          <div class="hero-actions"> <!-- Row holding the action buttons -->
+            <a href="project.html" class="btn btn-primary">View Projects</a> <!-- Solid button linking to Projects -->
+            <a href="contact.html" class="btn btn-secondary">Contact Me</a> <!-- Outlined button linking to Contact -->
+            <!-- Below link lines: href = LinkedIn URL, target = open in new tab, rel = security setting, class = ghost button style -->
+            <a 
+              href="https://www.linkedin.com/in/alvinaajuu/" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="btn btn-ghost"
+            >
+              LinkedIn ↗ <!-- Button text with an external-link arrow -->
+            </a> <!-- Ends the LinkedIn button -->
+          </div> <!-- Ends the button row -->
+        </div> <!-- Ends the right text column -->
+
+      </div> <!-- Ends the two-column grid -->
+    </section> <!-- Ends the hero section -->
+
+    <!-- QUICK HIGHLIGHTS SECTION (3 Minimal Cards) -->
+    <section class="highlights-section"> <!-- Section holding 3 quick summary cards -->
+      <div class="container"> <!-- Centers the cards on the page -->
+        <div class="grid-3"> <!-- Arranges the 3 cards in equal columns -->
+          
+          <!-- Card 1: Education -->
+          <div class="card"> <!-- First summary card -->
+            <h3>Education</h3> <!-- Card title -->
+            <!-- FILL IN: Degree, College, and Year -->
+            <p class="card-title"><!-- e.g., B.Tech in Computer Science & Engineering --></p> <!-- Placeholder for your degree -->
+            <p class="card-sub"><!-- e.g., Amal Jyothi College of Engineering (KTU) --></p> <!-- Placeholder for your college -->
+            <p class="card-meta"><!-- e.g., 2025 – 2029 | CGPA: ... --></p> <!-- Placeholder for years and CGPA -->
+          </div> <!-- Ends the Education card -->
+
+          <!-- Card 2: Leadership & Community -->
+          <div class="card"> <!-- Second summary card -->
+            <h3>Leadership &amp; Clubs</h3> <!-- Card title -->
+            <!-- FILL IN: Your club roles, workshops, or event organizing -->
+            <p class="card-title"><!-- e.g., Club Member / Event Coordinator --></p> <!-- Placeholder for your role -->
+            <p class="card-sub"><!-- Add club or hackathon names here --></p> <!-- Placeholder for club/event names -->
+            <p class="card-meta"><!-- Add a short 1-line detail --></p> <!-- Placeholder for a quick 1-line note -->
+          </div> <!-- Ends the Leadership card -->
+
+          <!-- Card 3: Focus Areas -->
+          <div class="card"> <!-- Third summary card -->
+            <h3>Focus Areas</h3> <!-- Card title -->
+            <!-- FILL IN: Your top 3–4 technical domains -->
+            <p class="card-title"><!-- e.g., Data Structures, Web Dev & AI --></p> <!-- Placeholder for main tech domains -->
+            <p class="card-sub"><!-- Add languages or tools you enjoy working with --></p> <!-- Placeholder for favorite languages/tools -->
+            <p class="card-meta"><!-- Add current learning goals --></p> <!-- Placeholder for what you're learning next -->
+          </div> <!-- Ends the Focus Areas card -->
+
+        </div> <!-- Ends the 3-column grid -->
+      </div> <!-- Ends the container -->
+    </section> <!-- Ends the highlights section -->
+  </main> <!-- Ends the main page content -->
+
+  <footer class="footer"> <!-- Bottom bar of the website -->
+    <div class="container footer-content"> <!-- Aligns copyright left and links right -->
+      <!-- FILL IN: Your Name & Year -->
+      <p>&copy; 2026 <!-- Your Name -->. All rights reserved.</p> <!-- Copyright line with a placeholder for your name -->
+      <div class="footer-links"> <!-- Groups footer links together -->
+        <a href="https://www.linkedin.com/in/alvinaajuu/" target="_blank" rel="noopener noreferrer">LinkedIn</a> <!-- Opens LinkedIn in a new tab -->
+        <a href="project.html">Projects</a> <!-- Links to Projects page -->
+        <a href="contact.html">Contact</a> <!-- Links to Contact page -->
+      </div> <!-- Ends the footer links group -->
+    </div> <!-- Ends the footer container -->
+  </footer> <!-- Ends the footer -->
+</body> <!-- Ends the visible page -->
+</html> <!-- Ends the HTML document -->
