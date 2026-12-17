@@ -1,0 +1,158 @@
+<!DOCTYPE html> <!-- Tells the browser this is an HTML5 web page -->
+<html lang="en"> <!-- Starts the web page and sets the language to English -->
+<head> <!-- Holds behind-the-scenes page info (title, fonts, CSS) -->
+  <meta charset="UTF-8" /> <!-- Lets the page display all standard letters and symbols -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Makes the page resize nicely on phones and tablets -->
+  <title>Alvina Aju | Portfolio</title> <!-- Sets the name shown on the browser tab -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" /> <!-- Connects early to Google Fonts to load fonts faster -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> <!-- Connects early to Google's font file server -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" /> <!-- Loads the Fraunces (headings) and Inter (body) fonts -->
+  <link rel="stylesheet" href="style.css" /> <!-- Connects our design and color file (style.css) -->
+</head> <!-- Ends the behind-the-scenes head section -->
+<body> <!-- Starts everything visible on the web page -->
+  <nav class="navbar"> <!-- Creates the top navigation bar that stays visible when scrolling -->
+    <div class="nav-container"> <!-- Keeps the navbar content centered and neatly spaced -->
+      <a href="index.html" class="nav-brand">Alvina Aju<span class="brand-dot">.</span></a> <!-- Site logo/name that links back to Home, with a colored dot -->
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"> <!-- Hamburger menu button for mobile screens -->
+        <span></span> <!-- Top line of the hamburger icon -->
+        <span></span> <!-- Middle line of the hamburger icon -->
+        <span></span> <!-- Bottom line of the hamburger icon -->
+      </button> <!-- Ends the mobile menu button -->
+      <ul class="nav-links"> <!-- List of page links in the top menu -->
+        <li><a href="index.html" class="active">Home</a></li> <!-- Link to Home page (highlighted as active) -->
+        <li><a href="skills.html">Skills &amp; Certifications</a></li> <!-- Link to Skills & Certifications page -->
+        <li><a href="project.html">Projects</a></li> <!-- Link to Projects page -->
+        <li><a href="contact.html">Contact</a></li> <!-- Link to Contact page -->
+      </ul> <!-- Ends the navigation links list -->
+    </div> <!-- Ends the navbar inner container -->
+  </nav> <!-- Ends the top navigation bar -->
+
+  <main> <!-- Holds the main content of this page -->
+    <!-- HERO & ABOUT ME -->
+    <section class="hero-section"> <!-- Top welcome/intro section -->
+      <div class="container hero-grid"> <!-- Splits the welcome area into two side-by-side columns -->
+        <div class="hero-image-wrapper"> <!-- Left column that holds the profile photo -->
+          <div class="photo-frame"> <!-- Decorative rounded border frame around the photo -->
+            <img src="assets/profile.jpg" alt="Alvina Aju" class="profile-photo" /> <!-- Shows your profile picture inside the frame -->
+          </div> <!-- Ends the photo frame -->
+        </div> <!-- Ends the left photo column -->
+
+        <div class="hero-content"> <!-- Right column that holds your intro text and buttons -->
+          <span class="badge">CSE 2nd Year &middot; Web Dev IG Lead @MuLearn</span> <!-- Small rounded pill tag showing your current role -->
+          <h1>Hi, I'm Alvina Aju.</h1> <!-- Big main greeting heading -->
+          <p class="lead-subtitle"> <!-- Starts the bold intro summary sentence -->
+            Computer Science &amp; Engineering undergraduate at Amal Jyothi College of Engineering (Autonomous), building full-stack products, AI/ML workflows, and student tech communities. <!-- Introduces your degree, college, and focus -->
+          </p> <!-- Ends the intro summary sentence -->
+          <p class="about-text"> <!-- Starts the first "About Me" paragraph -->
+            Engineering taught me early on that great software isn't just about syntax—it's about solving real problems, building communities, and showing up. From co-creating funded campus logistics prototypes and hyper-local panchayat marketplaces to leading peer mentorship sessions in web development, I love turning ideas into working products. <!-- Explains your mindset and past work -->
+          </p> <!-- Ends the first "About Me" paragraph -->
+          <p class="about-text"> <!-- Starts the second "About Me" paragraph -->
+            Currently focused on mastering Full Stack Development (MERN, Java, Python) while exploring applied Machine Learning and civic-tech innovation. <!-- Shares what tech you are learning and building with now -->
+          </p> <!-- Ends the second "About Me" paragraph -->
+
+          <div class="hero-actions"> <!-- Container that lines up the action buttons -->
+            <a href="project.html" class="btn btn-primary">Explore Projects</a> <!-- Main solid button linking to the Projects page -->
+            <a href="contact.html" class="btn btn-secondary">Raise an Inquiry</a> <!-- Outlined button linking to the Contact page -->
+            <a href="https://www.linkedin.com/in/alvinaajuu" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn &#8599;</a> <!-- Minimal button opening LinkedIn safely in a new tab -->
+          </div> <!-- Ends the button row -->
+        </div> <!-- Ends the right text column -->
+      </div> <!-- Ends the two-column hero grid -->
+    </section> <!-- Ends the welcome/hero section -->
+
+    <!-- EDUCATION & EXPERIENCE TIMELINE -->
+    <section class="section section-tinted"> <!-- Tinted background section for background timelines -->
+      <div class="container"> <!-- Centers the section content -->
+        <div class="section-header"> <!-- Holds the small label and heading for this section -->
+          <span class="section-eyebrow">Background</span> <!-- Small uppercase pill label above the heading -->
+          <h2>Education &amp; Leadership</h2> <!-- Section title -->
+        </div> <!-- Ends the section header -->
+
+        <div class="grid-2"> <!-- Places two cards side by side -->
+          <!-- Education Column -->
+          <div class="card"> <!-- White/ivory card for Education -->
+            <h3 class="card-heading">Education</h3> <!-- Card title with a bottom line -->
+            <div class="timeline-list"> <!-- Stacks all education items vertically -->
+              <div class="timeline-item"> <!-- First timeline item with a left accent line -->
+                <span class="timeline-date">Aug 2025 &ndash; May 2029</span> <!-- Date range -->
+                <h4>B.Tech in Computer Science &amp; Engineering</h4> <!-- Degree name -->
+                <p class="timeline-org">Amal Jyothi College of Engineering (Autonomous), Kanjirappally</p> <!-- College name and place -->
+              </div> <!-- Ends the first education item -->
+              <div class="timeline-item"> <!-- Second education timeline item -->
+                <span class="timeline-date">Jul 2023 &ndash; Apr 2025</span> <!-- Date range -->
+                <h4>Higher Secondary Education (PCMB)</h4> <!-- School level / stream -->
+                <p class="timeline-org">Crossroads Higher Secondary School, Kottayam</p> <!-- School name and city -->
+              </div> <!-- Ends the second education item -->
+              <div class="timeline-item"> <!-- Third education timeline item -->
+                <span class="timeline-date">2010 &ndash; 2023</span> <!-- Date range -->
+                <h4>CBSE Class 10th</h4> <!-- Qualification name -->
+                <p class="timeline-org">Crossroads Central School, Kottayam</p> <!-- School name and city -->
+              </div> <!-- Ends the third education item -->
+            </div> <!-- Ends the education timeline list -->
+          </div> <!-- Ends the Education card -->
+
+          <!-- Leadership & Experience Column -->
+          <div class="card"> <!-- White/ivory card for Experience & Campus Roles -->
+            <h3 class="card-heading">Experience &amp; Campus Roles</h3> <!-- Card title with a bottom line -->
+            <div class="timeline-list"> <!-- Stacks all experience items vertically -->
+              <div class="timeline-item"> <!-- First experience timeline item -->
+                <span class="timeline-date">Jun 2026 &ndash; Nov 2026</span> <!-- Internship dates -->
+                <h4>Machine Learning Intern</h4> <!-- Job role title -->
+                <p class="timeline-org">FlyRank AI &middot; Focused on applied Machine Learning workflows</p> <!-- Company name and short note -->
+              </div> <!-- Ends the first experience item -->
+              <div class="timeline-item"> <!-- Second experience timeline item -->
+                <span class="timeline-date">Aug 2026 &ndash; Present</span> <!-- Role start date to present -->
+                <h4>Women Innovation Lead &amp; Core Member</h4> <!-- Leadership title -->
+                <p class="timeline-org">Makerhub IEDC AJCE &amp; Blankspace</p> <!-- Campus organizations -->
+              </div> <!-- Ends the second experience item -->
+              <div class="timeline-item"> <!-- Third experience timeline item -->
+                <span class="timeline-date">Mar 2026 &ndash; Oct 2026</span> <!-- Role dates -->
+                <h4>IG Lead &ndash; Web Development</h4> <!-- Role title -->
+                <p class="timeline-org">MuLearn AJCE &middot; Led peer-mentorship &amp; project-based workflows</p> <!-- Organization and summary -->
+              </div> <!-- Ends the third experience item -->
+              <div class="timeline-item"> <!-- Fourth experience timeline item -->
+                <span class="timeline-date">Jun 2025 &ndash; Present</span> <!-- Role start date to present -->
+                <h4>AI/ML Team Member &amp; Placement Cell Ambassador</h4> <!-- Combined roles -->
+                <p class="timeline-org">BRIK Community &amp; AJCE Placement Cell</p> <!-- Organizations -->
+              </div> <!-- Ends the fourth experience item -->
+            </div> <!-- Ends the experience timeline list -->
+          </div> <!-- Ends the Experience card -->
+        </div> <!-- Ends the 2-column grid -->
+      </div> <!-- Ends the section container -->
+    </section> <!-- Ends the Education & Leadership section -->
+
+    <!-- HIGHLIGHTS STRIP -->
+    <section class="section"> <!-- Standard white/cream background section for highlights -->
+      <div class="container"> <!-- Centers the highlight cards -->
+        <div class="grid-3"> <!-- Places 3 cards side by side -->
+          <div class="card highlight-card"> <!-- First highlight card -->
+            <span class="stat-label">Open Source</span> <!-- Small category label -->
+            <h3>GSSoC &amp; Nexus Contributor</h3> <!-- Highlight title -->
+            <p>Contributed to collaborative open-source repositories during GirlScript Summer of Code and Nexus Spring of Code 2026.</p> <!-- Short description -->
+          </div> <!-- Ends the first highlight card -->
+          <div class="card highlight-card"> <!-- Second highlight card -->
+            <span class="stat-label">Mentorship &amp; Speaking</span> <!-- Small category label -->
+            <h3>NSS Resource Person</h3> <!-- Highlight title -->
+            <p>Mentored 50+ junior students on teamwork, communication, and personal branding alongside public speaking engagements.</p> <!-- Short description -->
+          </div> <!-- Ends the second highlight card -->
+          <div class="card highlight-card"> <!-- Third highlight card -->
+            <span class="stat-label">Campus Innovation</span> <!-- Small category label -->
+            <h3>Campus Ambassador</h3> <!-- Highlight title -->
+            <p>Representing Msigma Gokulam and AJCE Placement Cell while managing content for AI Club AJCE.</p> <!-- Short description -->
+          </div> <!-- Ends the third highlight card -->
+        </div> <!-- Ends the 3-column grid -->
+      </div> <!-- Ends the section container -->
+    </section> <!-- Ends the highlights section -->
+  </main> <!-- Ends the main page content -->
+
+  <footer class="footer"> <!-- Bottom bar of the website -->
+    <div class="container footer-content"> <!-- Aligns copyright on the left and links on the right -->
+      <p>&copy; 2026 Alvina Aju &middot; Kottayam, Kerala</p> <!-- Copyright notice and location -->
+      <div class="footer-links"> <!-- Groups the footer links together -->
+        <a href="https://www.linkedin.com/in/alvinaajuu" target="_blank" rel="noopener noreferrer">LinkedIn</a> <!-- Opens LinkedIn in a new tab -->
+        <a href="https://github.com/rkivealvii2112-hue" target="_blank" rel="noopener noreferrer">GitHub</a> <!-- Opens GitHub in a new tab -->
+        <a href="mailto:alvinaaju15@gmail.com">alvinaaju15@gmail.com</a> <!-- Opens the user's email app to message you -->
+      </div> <!-- Ends the footer links group -->
+    </div> <!-- Ends the footer container -->
+  </footer> <!-- Ends the footer -->
+</body> <!-- Ends the visible web page -->
+</html> <!-- Ends the HTML document -->
